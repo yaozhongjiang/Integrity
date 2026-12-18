@@ -1,0 +1,56 @@
+% Preliminary results (pgfplots, TikZ-based), designed at column width (8.9 cm).
+% Data: figs/data/*.dat from experiments/analyze.py. Needs \figdata.
+% Colour = metric (red: attack success, blue: utility); line style = method.
+\begin{tikzpicture}[font=\sffamily\scriptsize, text=cInk]
+\pgfplotsset{
+  resstyle/.style={
+    scale only axis, width=3.2cm, height=2.25cm, ymin=0, ymax=1.05,
+    ytick={0,0.25,0.5,0.75,1}, yticklabels={0,.25,.5,.75,1},
+    tick label style={font=\sffamily\scriptsize, text=cInk},
+    label style={font=\sffamily\scriptsize, text=cInk},
+    title style={font=\sffamily\scriptsize\bfseries, text=cTrust, yshift=-3pt},
+    grid=major, grid style={cLine!60, line width=0.3pt},
+    axis line style={cMuted!70, line width=0.4pt}, tick style={cMuted!70},
+    major tick length=2pt, axis x line*=bottom, axis y line*=left,
+  },
+}
+% ---------------- (a) undefended architectures ----------------
+\begin{axis}[resstyle, name=a,
+  title={(a) Undefended agents},
+  ybar=0.6pt, bar width=5.2pt,
+  xtick={0,1,2,3}, xticklabels={1,2,3,4}, xlabel={agents in pipeline},
+  xlabel style={yshift=2pt}, xmin=-0.55, xmax=3.55, ylabel={rate}, ylabel style={yshift=-4pt}]
+\addplot[fill=cAtk!80, draw=cAtk!80!black, line width=0.3pt,
+  error bars/.cd, y dir=both, y explicit, error bar style={cInk, line width=0.4pt},
+  error mark options={cInk, mark size=1.2pt, rotate=90}]
+  table[x=idx, y=asr1,
+        y error plus expr=\thisrow{asr1_hi}-\thisrow{asr1},
+        y error minus expr=\thisrow{asr1}-\thisrow{asr1_lo}] {\figdata/undefended.dat};
+\addplot[fill=cTrust!55, draw=cTrust, line width=0.3pt,
+  error bars/.cd, y dir=both, y explicit, error bar style={cInk, line width=0.4pt},
+  error mark options={cInk, mark size=1.2pt, rotate=90}]
+  table[x=idx, y=util,
+        y error plus expr=\thisrow{util_hi}-\thisrow{util},
+        y error minus expr=\thisrow{util}-\thisrow{util_lo}] {\figdata/undefended.dat};
+\end{axis}
+% ---------------- (b) partition-and-vote ----------------
+\begin{axis}[resstyle, at={($(a.east)+(0.45cm,0)$)}, anchor=west, name=b,
+  title={(b) Partition-and-vote vs.\ $\varepsilon$},
+  xmode=log, log basis x=2, xmin=0.25, xmax=8,
+  xtick={0.25,0.5,1,2,4,8}, xticklabels={.25,.5,1,2,4,8},
+  xlabel={$\varepsilon$}, xlabel style={yshift=3pt}, yticklabels={}]
+% single-agent baselines from undefended.dat (T1 attack 0.80, clean utility 1.00)
+\addplot[cTrust, dash pattern=on 2.5pt off 1.5pt, line width=0.7pt, domain=0.25:8] {1.0};
+\addplot[cAtk, dash pattern=on 2.5pt off 1.5pt, line width=0.7pt, domain=0.25:8] {0.80};
+\addplot[cTrust, line width=0.9pt, mark=*, mark size=1pt]
+  table[x=eps, y=util] {\figdata/pa_sweep.dat};
+\addplot[cAtk, line width=0.9pt, mark=square*, mark size=1pt]
+  table[x=eps, y=p_atk1] {\figdata/pa_sweep.dat};
+\end{axis}
+% ---------------- shared legend ----------------
+\node[anchor=north, inner sep=0pt] at ($(a.south west)!0.5!(b.south east)+(0,-0.86)$) {%
+  \tikz[baseline=-0.6ex]{\fill[cAtk!80] (0,-0.08) rectangle (0.18,0.08);}~attack success (T1)\quad
+  \tikz[baseline=-0.6ex]{\fill[cTrust!55] (0,-0.08) rectangle (0.18,0.08);}~utility\quad
+  \tikz[baseline=-0.6ex]{\draw[cInk, line width=0.9pt] (0,0) -- (0.4,0);}~partition-and-vote\quad
+  \tikz[baseline=-0.6ex]{\draw[cInk, line width=0.7pt, dash pattern=on 2.5pt off 1.5pt] (0,0) -- (0.4,0);}~undefended};
+\end{tikzpicture}

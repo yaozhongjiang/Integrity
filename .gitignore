@@ -1,0 +1,15 @@
+# LaTeX build by-products
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.bbl
+*.blg
+# Python
+__pycache__/
+*.pyc

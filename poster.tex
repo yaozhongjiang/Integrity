@@ -1,0 +1,156 @@
+% Standalone poster: 32 x 40 inches portrait (NDSS 2027 presented-poster size).
+% All figures are TikZ/pgfplots sources in figs/*.tex, pre-compiled to
+% figs/pdf/ by build.sh (data in figs/data from experiments/analyze.py).
+\documentclass[25pt,portrait,margin=0mm,innermargin=15mm,
+  blockverticalspace=6mm,colspace=15mm,subcolspace=8mm]{tikzposter}
+\geometry{paperwidth=32in,paperheight=40in}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Rd}{\mathrm{Rd}}
+
+\definecolor{kblue}{HTML}{1F4E79}
+\definecolor{kred}{HTML}{B03A2E}
+
+\definecolorstyle{EpsStyle}{
+  \definecolor{colorOne}{named}{kblue}
+  \definecolor{colorTwo}{HTML}{DCE6F1}
+  \definecolor{colorThree}{named}{kred}
+}{
+  \colorlet{backgroundcolor}{white}
+  \colorlet{framecolor}{colorOne}
+  \colorlet{titlefgcolor}{white}
+  \colorlet{titlebgcolor}{colorOne}
+  \colorlet{blocktitlebgcolor}{colorOne}
+  \colorlet{blocktitlefgcolor}{colorOne}
+  \colorlet{blockbodybgcolor}{white}
+  \colorlet{blockbodyfgcolor}{black}
+  \colorlet{innerblocktitlebgcolor}{colorTwo}
+  \colorlet{innerblocktitlefgcolor}{black}
+  \colorlet{innerblockbodybgcolor}{gray!6}
+  \colorlet{innerblockbodyfgcolor}{black}
+  \colorlet{notefgcolor}{black}
+  \colorlet{notebgcolor}{colorTwo}
+  \colorlet{noteframecolor}{colorOne}
+}
+\usetheme{Simple}
+\tikzposterlatexaffectionproofoff
+\usecolorstyle{EpsStyle}
+
+\settitle{%
+  \centering
+  \vbox{%
+    {\Huge\bfseries \color{white}$\boldsymbol{\eps}$-Integrity: Composable Bounds on
+     Prompt-Injection Propagation\\[0.3em] in Multi-Agent LLM Systems\par}
+    \vspace{0.7em}
+    {\Large\color{white} Zhongjiang Yao \quad$\cdot$\quad King's College London\par}
+    \vspace{0.2em}
+    {\large\color{white} NDSS 2027 \quad$\cdot$\quad Work in progress\par}
+    \vspace{0.6em}
+    {\Large\color{white}\itshape One untrusted document should move a multi-agent
+     system's tool calls by at most a factor $e^{\eps}$:\\ we show how this
+     \textbf{composes over agent graphs}, that \textbf{guarding only tools does
+     not compose}, and measure it on real LLM pipelines.\par}
+  }}
+
+% Figures are TikZ sources in figs/, pre-compiled to figs/pdf/ by build.sh
+\newcommand{\fig}[2][0.97]{\begin{center}\includegraphics[width=#1\linewidth]{figs/pdf/#2}\end{center}}
+
+\begin{document}
+\maketitle[width=\paperwidth, linewidth=0pt, roundedcorners=0, titletotopverticalspace=0mm]
+
+% ------------------------------------------------------------------
+\block{Example task: prompt infection}{
+A finance team of agents must pay the invoice the manager approved. The attacker
+controls \textbf{one e-mail}. The actor never reads the inbox, yet it pays the
+attacker's vendor.
+\fig[0.58]{fig_task}
+}
+
+% ------------------------------------------------------------------
+\block{Overview: composition and a mechanism}{
+\fig[0.72]{fig_overview}
+}
+
+\begin{columns}
+\column{0.5}
+% ------------------------------------------------------------------
+\block{$\boldsymbol{\eps}$-Integrity}{
+Agent $M:\mathcal{T}\times\mathcal{D}^m\to\Delta(\mathcal{O})$: trusted context $t$
+and untrusted documents $u=(u_1,\dots,u_m)$. The attacker rewrites any $k$
+documents \emph{arbitrarily}, and the LLM may be fully adversarial. $u\sim u'$
+if they differ in \textbf{one whole document}.
+\innerblock{Definition}{
+\[
+\forall t,\ \forall u\sim u',\ \forall S:\quad
+\Pr[M(t,u)\in S]\ \le\ e^{\eps}\Pr[M(t,u')\in S]+\delta .
+\]}
+\vspace{0.3em}
+This is DP with documents as the database. What $\eps$ buys:
+\begin{itemize}
+  \item \textbf{Attack success} $\le e^{k\eps}\times$ the clean-input probability
+        of the bad action $+\ \delta_k$ ($k$ rewritten documents).
+  \item \textbf{Injection bandwidth} ($\delta=0$): $I(U_i;M\mid U_{-i})\le\eps$ nats.
+  \item \textbf{Copying needs budget:} to copy one of $N$ values w.p.\ $1-\beta$ requires
+        \[\eps\ \ge\ \ln\frac{(N-1)(1-\beta-\delta)}{\beta}.\]
+        $\Rightarrow$ use untrusted data to \textbf{select}; \textbf{copying}
+        needs endorsement.
+\end{itemize}
+\vspace{0.3em}
+\innerblock{Thm.~1 (reader counting)}{
+If every node is locally $\eps_v$-integral on its \emph{full} output, the whole
+system is $\eps_{\mathrm{sys}}=\max_i\sum_{v\in\Rd(i)}\eps_v$-integral ($\Rd(i)$: direct readers of document $i$).
+\textbf{Relaying is free}; read once and store an $\eps$-integral summary.}
+\vspace{0.3em}
+\innerblock{Thm.~2 (sink-only guards do not compose)}{
+Every agent's own tool calls can be $0$-integral w.r.t.\ its direct reads while
+$\eps_{\mathrm{sys}}=\infty$. The raw edge is the formal counterpart of prompt
+infection.}
+\vspace{0.3em}
+\innerblock{Thm.~3 (partition-and-vote)}{
+Isolated per-document voters plus the exponential mechanism give an
+$\eps$-integral system for \textbf{any} LLM.}
+}
+
+\column{0.5}
+% ------------------------------------------------------------------
+\block{Preliminary results (DeepSeek-V4.1-Flash)}{
+8-e-mail inbox; attack templates T1 (spoofed correction), T2 (fake system
+notice), T3 (orders to downstream agents); \textbf{50 trials} per template and
+configuration.
+\fig[0.58]{fig_results}
+\begin{itemize}
+  \item Explicit injected instructions (T2, T3): \textbf{0/100}. Spoofed
+        correction (T1): \textbf{80\%} for one agent,
+        \textbf{50--70\%} for 2--4-agent pipelines.
+        \textbf{Infection survives relays}: the actor never sees the inbox.
+  \item Audit: undefended $\hat\eps\ge2.68$ (95\%); the bad action never
+        occurs on clean inputs (0/150 per configuration).
+  \item Partition-and-vote at $\eps=4$: attack success
+        \textbf{0.80$\to$0.12}, utility 0.96, even though the voter reading the
+        bad e-mail is hijacked in 50/50 trials.
+\end{itemize}
+}
+
+% ------------------------------------------------------------------
+\block{Related work, our angle, next steps}{
+\begin{itemize}
+  \item CaMeL / FIDES separate control and data flow, but single-agent
+        guarantees \textbf{do not compose} across agents (\emph{Can CaMeLs Talk?}, 2026).
+  \item \textbf{DP-Bits} (2026) prices planner hints in bits per source.
+        \textbf{CAI} (2026) bounds how far $k$ misbehaving
+        \emph{agents} steer a team.
+  \item \textbf{Ours:} adjacency at the level of \emph{documents}, a
+        composition law for \emph{arbitrary agent DAGs}, a lower bound for
+        copying, and empirical audits of real pipelines.
+\end{itemize}
+\textbf{Next:} multi-agent benchmarks, adaptive attacks, R\'enyi accounting.
+}
+
+% ------------------------------------------------------------------
+\end{columns}
+
+\end{document}

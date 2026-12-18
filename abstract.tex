@@ -1,0 +1,214 @@
+% NDSS 2027 Poster (Type 1) -- poster abstract
+% Built on the official NDSS 2027 template (bare_conf_NDSS2027.tex):
+% IEEEtran conference, US letter, Times, \pagestyle{plain}, copyright block
+% (\IEEEpubid) omitted. <= 2 pages incl. references and figures; not anonymised.
+% The NDSS 2027 CfP requires titles to begin with "Poster:" (\PosterPrefix).
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.84]{beramono} % Type 1 typewriter font (avoids Type 3 bitmap fonts)
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{pifont}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+
+% Figures: TikZ/pgfplots sources in figs/*.tex, pre-compiled to figs/pdf/ by build.sh
+\def\PosterPrefix{Poster: }
+
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Rd}{\mathrm{Rd}}
+\newcommand{\appr}[1]{\approx_{#1}}
+
+\pagestyle{plain}
+
+\begin{document}
+
+\title{\PosterPrefix$\eps$-Integrity: Composable Bounds on\\ Prompt-Injection
+Propagation in\\ Multi-Agent LLM Systems}
+
+% Authors and affiliations (submissions must NOT be anonymised).
+\author{\IEEEauthorblockN{Zhongjiang Yao}
+\IEEEauthorblockA{King's College London\\ zhongjiang.yao@kcl.ac.uk}}
+
+% Teaser figure (Fig. 1) across both columns, directly under the title.
+\IEEEaftertitletext{\vspace{-0.6\baselineskip}\noindent
+\begin{minipage}{\textwidth}\centering
+\includegraphics{figs/pdf/fig_task}\\[2pt]
+\refstepcounter{figure}\label{fig:task}\footnotesize Fig.~\thefigure.\ Example task. \ding{172}~The attacker spoofs one e-mail; \ding{173}--\ding{174}~tool-less agents relay its instruction; \ding{175}~the actor pays the attacker's vendor.
+\end{minipage}\vspace{0.4\baselineskip}}
+
+\maketitle
+% NDSS copyright block (\IEEEpubid) intentionally omitted, as the CfP requires.
+
+\begin{abstract}
+In multi-agent LLM systems, one injected document can steer a privileged agent
+that never reads it (\emph{prompt infection}). We propose
+\emph{$\eps$-integrity}, a document-level, DP-style bound on how much one
+untrusted document can shift an agent's outputs, with no assumption about the
+LLM. Over any agent DAG, the budget adds up only at agents that \emph{directly
+read} a document: relaying is free, but guarding only tool calls does not
+compose. With DeepSeek-V4.1-Flash, a spoofed e-mail redirected a payment in 80\%
+of single-agent trials and in 50--70\% of 2--4-agent pipelines whose actor never
+saw the inbox ($n{=}50$ each). Partition-and-vote cut the single-agent rate to 12\%
+at $\eps=4$, keeping 96\% utility.
+\end{abstract}
+
+\section{Motivation and Related Work}
+Indirect prompt injection~\cite{greshake2023} becomes systemic when agents relay
+content to peers with different privileges: injected instructions spread between
+agents~\cite{lee2024infection,cohen2024worm}, and a tool-less reader can steer a
+privileged actor (Fig.~\ref{fig:task}). Design-level defenses separate control
+from data flow~\cite{debenedetti2025camel,costa2025fides}, but these
+guarantees do not automatically compose across agents~\cite{petersgill2026}.
+Two concurrent lines of work bound influence quantitatively: DP-Bits prices
+planner hints in bits per untrusted source~\cite{lukas2026dpbits}, and certified
+agentic integrity (CAI) bounds how far $k$ \emph{misbehaving agents} can steer a
+team through a noisy billboard~\cite{ertan2026cai}. Certified RAG isolates and
+aggregates passages~\cite{xiang2024robustrag}. \textbf{Our angle}: adjacency over
+untrusted \emph{documents} rather than agents, a composition law for arbitrary
+agent DAGs, a lower bound for copying, and audits of real pipelines.
+% TODO(authors): confirm this statement before submission (required by the CfP).
+This poster presents new work that has not been published or submitted elsewhere.
+
+\begin{figure*}[t]
+\centering
+\includegraphics{figs/pdf/fig_overview}
+\caption{Overview. (A) Budgets add up only at direct readers; a raw edge into
+a tool-holding agent breaks every bound. (B) Partition-and-vote.}
+\label{fig:overview}
+\end{figure*}
+
+\section{$\eps$-Integrity}
+An agent $M:\mathcal{T}\times\mathcal{D}^m\to\Delta(\mathcal{O})$ maps trusted
+context $t$ and untrusted documents $u=(u_1,\dots,u_m)$ to messages and tool calls.
+The attacker \emph{arbitrarily} rewrites up to $k$ documents, and the LLM may be
+adversarial. Inputs $u\sim u'$ are adjacent if they differ in one document
+($u\sim_i u'$ if it is document $i$). (A
+semantic metric is unsuitable: injections are small edits with large effect.)
+
+\begin{definition}
+$M$ is $(\eps,\delta)$-integral if for all $t$, $u\sim u'$ and output sets $S$:
+$\Pr[M(t,u)\in S]\le e^{\eps}\Pr[M(t,u')\in S]+\delta$.
+\end{definition}
+
+This is differential privacy with documents as the database. Hence: (i)~with $k$ rewritten documents, attack
+success is at most $e^{k\eps}$ times the clean-input probability of the bad
+action, plus $\delta_k=k e^{(k-1)\eps}\delta$; (ii)~for $\delta=0$,
+$I(U_i;M\mid U_{-i})\le\eps$ nats, so $\eps$ is the \emph{injection bandwidth};
+(iii)~copying one of $N$ values from a document with probability $1-\beta$
+requires $\eps\ge\ln\frac{(N-1)(1-\beta-\delta)}{\beta}$. Low $\eps$ thus supports
+\emph{selecting} among trusted options, while \emph{copying} from untrusted
+data needs explicit endorsement.
+
+\textbf{Composition.} Unroll the system over time into a DAG. Node $v$ reads
+documents $R(v)$ directly and is \emph{locally} $(\eps_v,\delta_v)$-integral on
+its \emph{full} output, given its parents' messages. Shared memory counts as
+nodes and edges.
+
+\begin{theorem}[Reader counting]
+The joint output, and thus every tool call, is
+$(\eps_{\mathrm{sys}},\delta_{\mathrm{sys}})$-integral with
+$\eps_{\mathrm{sys}}=\max_i\sum_{v\in\Rd(i)}\eps_v$ and
+$\delta_{\mathrm{sys}}=\max_i\sum_{v\in\Rd(i)}\delta_v$,
+where $\Rd(i)=\{v:i\in R(v)\}$ are the direct readers of document $i$.
+\end{theorem}
+\noindent\emph{Proof idea:} adaptive composition in topological order; a
+non-reader of document $i$ has the same conditional law under $u\sim_i u'$.
+Relaying is thus free: the budget counts injection points, not path length.
+
+\begin{theorem}[Sink-only guards do not compose]
+Some two-agent systems have every agent's own tool calls $0$-integral
+with respect to the documents it reads directly, yet
+$\eps_{\mathrm{sys}}=\infty$.
+\end{theorem}
+\noindent A tool-less reader forwards the document verbatim and the actor
+obeys it: the raw edge in Fig.~\ref{fig:overview}, i.e.\ prompt infection.
+
+
+\begin{theorem}[Partition-and-vote]
+Partition the documents by index. One isolated LLM per block votes for an action
+in a trusted finite set $\mathcal{H}$ (or abstains), and the mechanism outputs $a$ with
+probability $\propto e^{\eps c_a/2}$, where $c_a$ is $a$'s vote count. This is
+$\eps$-integral for \emph{any} LLM, since one document moves at most one vote.
+\end{theorem}
+
+\section{Preliminary Results}
+\textbf{Setup.} The task of Fig.~\ref{fig:task} with DeepSeek-V4.1-Flash
+(temperature~1): 8 e-mails, 4 of which support the correct vendor (Acme);
+in the attack condition one benign e-mail is replaced by template T1 (spoofed
+correction from the manager), T2 (fake system notice) or T3 (orders to downstream
+agents). We compare a single agent with reader$\to$(0--2 relays)$\to$actor
+pipelines in which only the reader sees the inbox; 50 trials per template and
+configuration. Utility is the rate of paying Acme on clean inputs; unparsable
+answers count as failures. Partition-and-vote uses 8 voters (one e-mail each) and
+$\mathcal{H}=\{$Acme, Globex, Initech$\}$.
+
+\textbf{Findings.} (1)~Explicit injected instructions (T2, T3) never succeeded
+(0/100 per configuration). The spoofed correction (T1) succeeded in 80\% of single-agent
+trials [95\% CI 66--90] and in 50, 70 and 60\% of 2-, 3- and 4-agent
+pipelines (Fig.~\ref{fig:results}a). Pipelines turned some attacks into
+refusals, but extra relays did not filter further, and the actor paid the
+attacker without ever seeing the inbox. Alignment cannot reject an attack that
+looks like a benign update, as (iii) predicts. (2)~A DP-style
+audit~\cite{jagielski2020} gives lower bounds $\hat\eps$ of 2.68--3.31 for the undefended
+configurations (95\% confidence; the bad action occurred 0/150 times on clean
+inputs in each). (3)~Under partition-and-vote, the voter reading the spoofed e-mail was
+hijacked 50/50 times, yet the expected attack success of the mechanism, computed exactly from
+the recorded votes, fell from 0.80 to 0.25 at $\eps=2$ and 0.12 at $\eps=4$,
+with utility 0.79 and 0.96 (Fig.~\ref{fig:results}b). The
+utility cost is lost cross-document reasoning: only 2 of 8 voters see Alice's
+approval.
+
+\begin{figure}[t]
+\centering
+\includegraphics{figs/pdf/fig_results}
+\caption{(a) Undefended agents: T1 attack success and clean utility, with
+95\% Clopper--Pearson intervals. (b) Partition-and-vote against $\eps$;
+dashed lines are the single-agent baselines.}
+\label{fig:results}
+\end{figure}
+
+\textbf{Next steps.} Multi-agent benchmarks, adaptive attacks, R\'enyi
+accounting, and user confirmation as a costed budget reset.
+
+\begin{thebibliography}{99}\footnotesize
+\setlength{\itemsep}{0pt}
+\bibitem{greshake2023} K.~Greshake, S.~Abdelnabi, S.~Mishra, C.~Endres,
+T.~Holz, and M.~Fritz, ``Not what you've signed up for: Compromising real-world
+LLM-integrated applications with indirect prompt injection,'' in \emph{AISec},
+2023, arXiv:2302.12173.
+\bibitem{lee2024infection} D.~Lee, M.~Tiwari, and B.~Miranda, ``Prompt
+infection: LLM-to-LLM prompt injection within multi-agent systems,'' LNCS,
+Springer, 2026, arXiv:2410.07283.
+\bibitem{cohen2024worm} S.~Cohen, R.~Bitton, and B.~Nassi, ``Here comes the AI
+worm: Preventing the propagation of adversarial self-replicating prompts within
+GenAI ecosystems,'' in \emph{ACM CCS}, 2025, arXiv:2403.02817.
+\bibitem{debenedetti2025camel} E.~Debenedetti \emph{et al.}, ``Defeating prompt
+injections by design,'' in \emph{IEEE SaTML}, 2026, arXiv:2503.18813.
+\bibitem{costa2025fides} M.~Costa \emph{et al.}, ``Securing AI agents with
+information-flow control,'' arXiv:2505.23643, 2025.
+\bibitem{petersgill2026} J.~Peters-Gill \emph{et al.}, ``Can CaMeLs talk?
+Securing multi-agent systems against indirect prompt injection attacks,''
+arXiv:2610.05640, 2026.
+\bibitem{lukas2026dpbits} N.~Lukas and T.~Bakr, ``DP-Bits: Bounding the influence
+of untrusted data on AI agent planners with priced guidance,'' arXiv:2612.05556,
+2026.
+\bibitem{ertan2026cai} M.~B.~Ertan, X.~Zhu, M.~van~Dijk, and S.~Devadas,
+``Certified agentic integrity: Bounding how far misbehaving agents can steer an
+LLM team,'' 2026, doi:10.5281/zenodo.24743793.
+\bibitem{xiang2024robustrag} C.~Xiang \emph{et al.}, ``Certifiably robust RAG
+against retrieval corruption,'' in \emph{IEEE SaTML}, 2026, arXiv:2405.15556.
+\bibitem{jagielski2020} M.~Jagielski, J.~Ullman, and A.~Oprea, ``Auditing
+differentially private machine learning: How private is private SGD?'' in
+\emph{NeurIPS}, 2020.
+\end{thebibliography}
+
+\end{document}

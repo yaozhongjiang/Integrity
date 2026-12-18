@@ -1,0 +1,122 @@
+% Shared figure style: palette, cartoon characters (pure TikZ) and layout helpers.
+% Figures are designed at their printed size, so text is >= 7 pt in the paper.
+% Needs TikZ libraries: arrows.meta, positioning, fit, backgrounds, calc, shadows.
+
+% ---------------- palette ----------------
+\definecolor{cInk}{HTML}{2B2D42}      % outlines, main text
+\definecolor{cMuted}{HTML}{6B7280}    % secondary text
+\definecolor{cLine}{HTML}{C5CDD8}     % card borders
+\definecolor{cPanel}{HTML}{F4F6F9}    % panel fill
+\definecolor{cTrust}{HTML}{2F5D8C}    % trusted / bounded
+\definecolor{cAtk}{HTML}{B83227}      % untrusted / attack path
+\definecolor{cOk}{HTML}{2E7D4F}       % trusted action
+\definecolor{cReader}{HTML}{F6C88A}
+\definecolor{cRelay}{HTML}{A9C3E8}
+\definecolor{cActor}{HTML}{9BD5AC}
+\definecolor{cMail}{HTML}{E3EAF5}
+\definecolor{cMailBad}{HTML}{F6C9C4}
+\definecolor{cGold}{HTML}{F2C14E}
+
+\tikzset{
+  robotcolor/.store in=\robotcolor, robotcolor=cRelay,
+  envcolor/.store in=\envcolor, envcolor=cMail,
+  % ---------------- friendly robot agent (about 1.9 x 1.2 units) ----------------
+  pics/robot/.style={code={
+    \begin{scope}[line width=0.45pt, draw=cInk]
+    \draw (0,0.95) -- (0,1.16);
+    \fill[cGold, draw=cInk] (0,1.21) circle (0.075);
+    \draw[fill=gray!35, rounded corners=0.5pt] (-0.53,0.55) rectangle (-0.45,0.76);
+    \draw[fill=gray!35, rounded corners=0.5pt] (0.45,0.55) rectangle (0.53,0.76);
+    \draw[fill=\robotcolor, rounded corners=2.5pt] (-0.45,0.34) rectangle (0.45,0.95);
+    \fill[white] (-0.18,0.68) circle (0.115); \fill[white] (0.18,0.68) circle (0.115);
+    \draw[line width=0.3pt] (-0.18,0.68) circle (0.115) (0.18,0.68) circle (0.115);
+    \fill[cInk] (-0.16,0.67) circle (0.055); \fill[cInk] (0.2,0.67) circle (0.055);
+    \fill[white] (-0.14,0.7) circle (0.018); \fill[white] (0.22,0.7) circle (0.018);
+    \fill[red!40, opacity=0.6] (-0.31,0.5) circle (0.05); \fill[red!40, opacity=0.6] (0.31,0.5) circle (0.05);
+    \draw[line cap=round] (-0.12,0.47) .. controls (0,0.41) .. (0.12,0.47);
+    \draw[line width=1pt, cInk!65, line cap=round] (-0.37,0.17) -- (-0.57,-0.06);
+    \draw[line width=1pt, cInk!65, line cap=round] (0.37,0.17) -- (0.57,-0.06);
+    \draw[line width=1.1pt, cInk!65, line cap=round] (-0.17,-0.33) -- (-0.17,-0.57);
+    \draw[line width=1.1pt, cInk!65, line cap=round] (0.17,-0.33) -- (0.17,-0.57);
+    \draw[fill=\robotcolor, rounded corners=2.5pt] (-0.37,-0.34) rectangle (0.37,0.29);
+    \draw[line width=0.3pt, fill=white, rounded corners=0.8pt] (-0.19,-0.12) rectangle (0.19,0.12);
+    \fill[cOk] (-0.1,0) circle (0.04); \fill[cGold] (0.01,0) circle (0.04); \fill[cAtk] (0.11,0) circle (0.04);
+    \end{scope}
+  }},
+  % ---------------- attacker (little devil in a hoodie) ----------------
+  pics/devil/.style={code={
+    \begin{scope}[line width=0.45pt, draw=cInk]
+    \fill[cAtk!85!black] (-0.31,0.6) -- (-0.43,1.0) -- (-0.13,0.72) -- cycle;
+    \fill[cAtk!85!black] (0.31,0.6) -- (0.43,1.0) -- (0.13,0.72) -- cycle;
+    \draw[fill=cInk!80, rounded corners=2pt] (-0.42,-0.58) -- (-0.34,-0.04)
+      .. controls (0,0.06) .. (0.34,-0.04) -- (0.42,-0.58) -- cycle;
+    \draw[fill=cAtk!70] (0,0.42) circle (0.4);
+    \draw[line width=0.8pt, line cap=round] (-0.27,0.62) -- (-0.08,0.53) (0.27,0.62) -- (0.08,0.53);
+    \fill[cGold] (-0.14,0.46) circle (0.06); \fill[cGold] (0.14,0.46) circle (0.06);
+    \fill[cInk] (-0.13,0.45) circle (0.025); \fill[cInk] (0.15,0.45) circle (0.025);
+    \draw[fill=white] (-0.19,0.28) .. controls (0,0.12) .. (0.19,0.28) .. controls (0,0.22) .. (-0.19,0.28);
+    \end{scope}
+  }},
+  % ---------------- human user ----------------
+  pics/user/.style={code={
+    \begin{scope}[line width=0.45pt, draw=cInk]
+    \draw[fill=cTrust!55, rounded corners=2pt] (-0.44,-0.55) -- (-0.44,-0.08)
+      .. controls (-0.44,0.2) and (0.44,0.2) .. (0.44,-0.08) -- (0.44,-0.55) -- cycle;
+    \draw[fill=orange!25] (0,0.53) circle (0.29);
+    \fill[brown!55!black] (-0.29,0.6) .. controls (-0.3,0.95) and (0.3,0.95) .. (0.29,0.6)
+      .. controls (0.12,0.76) and (-0.12,0.76) .. (-0.29,0.6);
+    \fill[cInk] (-0.1,0.55) circle (0.033); \fill[cInk] (0.1,0.55) circle (0.033);
+    \draw[line cap=round] (-0.09,0.43) .. controls (0,0.38) .. (0.09,0.43);
+    \end{scope}
+  }},
+  % ---------------- e-mail envelope (0.7 x 0.46) ----------------
+  pics/envelope/.style={code={
+    \draw[line width=0.45pt, draw=cInk!80, fill=\envcolor, rounded corners=0.8pt]
+      (-0.35,-0.23) rectangle (0.35,0.23);
+    \draw[line width=0.45pt, draw=cInk!80, line join=round] (-0.33,0.21) -- (0,-0.03) -- (0.33,0.21);
+  }},
+  % ---------------- money bag ----------------
+  pics/moneybag/.style={code={
+    \begin{scope}[line width=0.45pt, draw=cInk]
+    \draw[fill=cGold] (0,-0.15) ellipse (0.38 and 0.36);
+    \draw[fill=cGold, line join=round] (-0.12,0.2) -- (-0.22,0.39) -- (0.22,0.39) -- (0.12,0.2);
+    \draw[line width=0.9pt, brown!70!black] (-0.15,0.22) -- (0.15,0.22);
+    \node[font=\sffamily\bfseries\small, text=cInk] at (0,-0.15) {\pounds};
+    \end{scope}
+  }},
+}
+
+% ---------------------------------------------------------------------------
+% Layout helpers (node based, so arrows attach to borders)
+% ---------------------------------------------------------------------------
+\tikzset{
+  softshadow/.style={drop shadow={shadow xshift=0.4pt, shadow yshift=-0.6pt,
+                                  opacity=0.16, fill=black}},
+  card/.style={draw=cLine, line width=0.5pt, rounded corners=3pt, fill=white, softshadow},
+  cardlabel/.style={align=center, font=\sffamily\scriptsize, text=cInk, inner sep=0.5pt},
+  flow/.style={-{Latex[length=1.9mm, width=1.5mm]}, line width=0.7pt, draw=cInk!75},
+  atkflow/.style={flow, draw=cAtk, line width=0.85pt},
+  okflow/.style={flow, draw=cTrust},
+  rawflow/.style={flow, draw=cAtk, line width=0.85pt, dash pattern=on 2.6pt off 1.6pt},
+  note/.style={draw=cAtk, line width=0.45pt, rounded corners=2pt, fill=cAtk!6, text=cAtk,
+               align=center, font=\sffamily\scriptsize, inner sep=1.6pt},
+  panel/.style={draw=cLine, line width=0.5pt, rounded corners=4pt, fill=cPanel},
+  ptitle/.style={font=\sffamily\scriptsize\bfseries, text=cTrust, inner sep=1pt},
+  stepbadge/.style={circle, fill=cAtk, text=white, font=\sffamily\bfseries\fontsize{6}{6}\selectfont,
+               inner sep=0pt, minimum size=3.4mm},
+  chip/.style={draw=#1, line width=0.5pt, rounded corners=1.5pt, fill=#1!8, text=#1,
+               font=\sffamily\scriptsize\bfseries, minimum height=0.4cm, inner sep=1.5pt},
+  nohyph/.style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+}
+% \vagent{name}{node options}{robot colour}{label}: card, robot above a centred label
+\newcommand{\vagent}[4]{%
+  \node[card, minimum width=1.9cm, minimum height=2.2cm, #2] (#1) {};
+  \pic[robotcolor=#3, scale=0.5] at ($(#1.center)+(0,0.35)$) {robot};
+  \node[cardlabel, anchor=north] at ($(#1.center)+(0,-0.12)$) {#4};
+}
+% \hagent{name}{node options}{robot colour}{label}: card, robot left of a label
+\newcommand{\hagent}[4]{%
+  \node[card, minimum width=2.15cm, minimum height=0.92cm, #2] (#1) {};
+  \pic[robotcolor=#3, scale=0.33] at ($(#1.west)+(0.36,-0.08)$) {robot};
+  \node[cardlabel, anchor=west, align=left] at ($(#1.west)+(0.7,0)$) {#4};
+}

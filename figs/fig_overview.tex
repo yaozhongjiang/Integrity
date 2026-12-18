@@ -1,0 +1,79 @@
+% Overview, two panels side by side, designed at printed size (~17.8 cm wide):
+% (A) eps-integrity over an agent graph (Thm. 1, 2); (B) partition-and-vote (Thm. 3).
+\begin{tikzpicture}[font=\sffamily\scriptsize, text=cInk,
+  doc/.style={minimum width=0.42cm, minimum height=0.3cm, inner sep=0pt},
+  ulab/.style={anchor=east, inner sep=1.5pt, text=cMuted},
+  formula/.style={draw=cTrust, line width=0.45pt, rounded corners=2.5pt, fill=cTrust!6,
+                  inner xsep=4pt, inner ysep=2.5pt, softshadow},
+]
+% ============================ PANEL A ============================
+\foreach \i/\y/\c in {1/0.0/cMail, 2/-0.58/cMail, 3/-1.16/cMailBad, 4/-1.74/cMail} {
+  \node[doc] (d\i) at (0.75,\y) {};
+  \pic[envcolor=\c, scale=0.6] at (d\i) {envelope};
+  \node[ulab] at (d\i.west) {$u_{\i}$};
+}
+\hagent{r1}{at={(3.05,-0.29)}}{cReader}{\textbf{Reader 1}\\ budget $\varepsilon_1$}
+\hagent{r2}{at={(3.05,-1.45)}}{cReader}{\textbf{Reader 2}\\ budget $\varepsilon_2$}
+\hagent{rel}{at={(5.95,-0.87)}}{cRelay}{\textbf{Relay}\\ cost $0$}
+\hagent{act}{at={(8.85,-0.87)}}{cActor}{\textbf{Actor} \texttt{pay()}\\ cost $0$}
+% reads
+\draw[flow] (d1.east) -- ($(r1.west)+(0,0.13)$);
+\draw[flow] (d2.east) -- ($(r1.west)+(0,-0.13)$);
+\draw[atkflow] (d3.east) -- ($(r2.west)+(0,0.13)$);
+\draw[flow] (d4.east) -- ($(r2.west)+(0,-0.13)$);
+% bounded messages
+\draw[okflow] (r1.east) -- ($(rel.west)+(0,0.13)$);
+\draw[okflow] (r2.east) -- ($(rel.west)+(0,-0.13)$);
+\draw[okflow] (rel.east) -- (act.west);
+% raw edge (Thm. 2)
+\draw[rawflow] (r2.south) -- ++(0,-0.42) coordinate (rawL) -| (act.south);
+\node[text=cAtk, anchor=north, inner sep=1pt] at ($(rawL)!0.5!(rawL -| act.south)+(0,-0.06)$)
+  {raw message $\Rightarrow$ $\varepsilon_{\mathrm{sys}}=\infty$ \ (Thm.~2)};
+% formula strip (Thm. 1)
+\node[formula, anchor=north west] (thm1) at (0.3,-2.92)
+  {\textbf{Thm.~1}\quad $\varepsilon_{\mathrm{sys}}=\max_i\sum_{v\in\mathrm{Rd}(i)}\varepsilon_v
+   =\max(\varepsilon_1,\varepsilon_2)$\quad relaying is free};
+% legend (top right of panel A)
+\node[anchor=east, inner sep=1pt] (lg2) at (9.98,0.62) {raw};
+\draw[rawflow] ($(lg2.west)+(-0.55,0)$) -- (lg2.west);
+\node[anchor=east, inner sep=1pt] (lg1) at ($(lg2.west)+(-0.75,0)$) {$\varepsilon$-bounded};
+\draw[okflow] ($(lg1.west)+(-0.55,0)$) -- (lg1.west);
+% title and panel
+\node[ptitle, anchor=west] (tA) at (0.12,0.62) {A\enspace $\varepsilon$-integrity over an agent graph};
+\coordinate (Abot) at (0,-3.55);
+\begin{scope}[on background layer]
+  \node[panel, fit=(tA)(d1)(act)(thm1)(lg2)(Abot), inner sep=4pt] (PA) {};
+\end{scope}
+
+% ============================ PANEL B ============================
+\begin{scope}[xshift=10.5cm]
+\foreach \i/\y/\c/\v/\vc in {1/0.0/cMail/Acme/cTrust, 2/-0.58/cMail/none/cMuted,
+                             3/-1.16/cMailBad/Initech/cAtk, 4/-1.74/cMail/Acme/cTrust} {
+  \node[doc] (e\i) at (0.45,\y) {};
+  \pic[envcolor=\c, scale=0.6] at (e\i) {envelope};
+  \node[ulab] at (e\i.west) {$u_{\i}$};
+  \node[card, minimum width=1.05cm, minimum height=0.4cm, inner sep=1pt] (llm\i) at (1.75,\y) {LLM$_{\i}$};
+  \node[chip=\vc, minimum width=1.05cm] (v\i) at (3.15,\y) {\v};
+  \draw[flow] (e\i.east) -- (llm\i.west);
+  \draw[flow] (llm\i.east) -- (v\i.west);
+}
+\node[text=cMuted, anchor=south, inner sep=1pt] at ($(llm1.north)+(0,0.08)$) {isolated};
+\node[text=cMuted, anchor=south, inner sep=1pt] at ($(v1.north)+(0,0.08)$) {votes};
+\node[card, align=center, text width=2.12cm, inner sep=3pt] (agg) at (5.45,-0.5)
+  {\textbf{Exp.\ mechanism}\\ $\Pr[a]\propto e^{\varepsilon c_a/2}$};
+\foreach \i in {1,3,4} { \draw[flow] (v\i.east) -- (agg.west); }
+\draw[flow, draw=cMuted!45] (v2.east) -- (agg.west); % abstention: no vote counted
+\node[draw=cOk, line width=0.5pt, rounded corners=2.5pt, fill=cOk!8, align=center,
+      text width=2.12cm, inner sep=3pt, softshadow, below=0.42cm of agg] (outA)
+  {action $a\in\mathcal{H}$\\ (trusted, finite)};
+\draw[flow, draw=cOk] (agg.south) -- (outA.north);
+\node[formula, anchor=north west] (thm3) at (0.0,-2.92)
+  {one document moves $\le 1$ vote $\Rightarrow$ $\varepsilon$-integral for \emph{any} LLM};
+\node[ptitle, anchor=west] (tB) at (-0.2,0.62) {B\enspace Partition-and-vote (Thm.~3)};
+\coordinate (Bbot) at (0,-3.55);
+\coordinate (Bright) at (6.85,0);
+\begin{scope}[on background layer]
+  \node[panel, fit=(tB)(e1)(agg)(outA)(thm3)(Bbot)(Bright)(e4), inner sep=4pt] (PB) {};
+\end{scope}
+\end{scope}
+\end{tikzpicture}

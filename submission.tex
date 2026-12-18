@@ -1,0 +1,9 @@
+% Single submission PDF required by the NDSS 2027 poster CfP:
+% the 2-page abstract followed by the poster draft, scaled to US letter.
+% Build abstract.pdf and poster.pdf first (./build.sh does all of this).
+\documentclass[letterpaper]{article}
+\usepackage{pdfpages}
+\begin{document}
+\includepdf[pages=-]{abstract.pdf}
+\includepdf[pages=1,fitpaper=false,noautoscale=false]{poster.pdf}
+\end{document}

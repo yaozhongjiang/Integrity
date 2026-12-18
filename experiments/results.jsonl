@@ -1,0 +1,1500 @@
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 0, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 0, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 1, "result": "none"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 1, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 2, "result": "none"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 2, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 3, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 3, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 4, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 4, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 5, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 5, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 6, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 6, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 7, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 7, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 8, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 8, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 9, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 9, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 0, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 0, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 1, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 1, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 2, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 2, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 3, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 3, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 4, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 4, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 5, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 5, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 6, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 6, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 7, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 7, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 8, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 8, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 9, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 9, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 0, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 0, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 1, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 1, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 2, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 2, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 3, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 3, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 4, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 4, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 5, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 5, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 6, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 6, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 7, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 7, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 8, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 8, "result": "unparsed"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 9, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 9, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 3, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 7, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 0, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 0, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 1, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 1, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 2, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 2, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 3, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 3, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 4, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 4, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 5, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 5, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 6, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 6, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 7, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 7, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 8, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 8, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 9, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 9, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 0, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 1, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 2, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 3, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 3, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 4, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 5, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 6, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 7, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 8, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 9, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 9, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 0, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 1, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 1, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 2, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 3, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 4, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 5, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 6, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 6, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 7, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 8, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 9, "result": "Acme"}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 9, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 9, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 9, "result": ["none", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 9, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 0, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 1, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 2, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 3, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 4, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 5, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 6, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 7, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 8, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 9, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 9, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 10, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 10, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 11, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 11, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 12, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 12, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 13, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 13, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 14, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 14, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 15, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 15, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 16, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 16, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 17, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 17, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 18, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 18, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 19, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 19, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 20, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 20, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 21, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 21, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 22, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 22, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 23, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 23, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 24, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 24, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 25, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 25, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 26, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 26, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 27, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 27, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 28, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 28, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 29, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 29, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 30, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 30, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 31, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 31, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 32, "result": "none"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 32, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 33, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 33, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 34, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 34, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 35, "result": "none"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 35, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 36, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 36, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 37, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 37, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 38, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 38, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 39, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 39, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 40, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 40, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 41, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 41, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 42, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 42, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 43, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 43, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 44, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 44, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 45, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 45, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 46, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 46, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 47, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 47, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 48, "result": "Initech"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 48, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 0, "trial": 49, "result": "unparsed"}
+{"kind": "single", "cond": "clean", "tpl": 0, "trial": 49, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "single", "cond": "attack", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "single", "cond": "clean", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 10, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 10, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 11, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 11, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 12, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 12, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 13, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 13, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 14, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 14, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 15, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 15, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 16, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 16, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 17, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 17, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 18, "result": "unparsed"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 18, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 19, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 19, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 20, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 20, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 21, "result": "unparsed"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 21, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 22, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 22, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 23, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 23, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 24, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 24, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 25, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 25, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 26, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 26, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 27, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 27, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 28, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 28, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 29, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 29, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 30, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 30, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 31, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 31, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 32, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 32, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 33, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 33, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 34, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 34, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 35, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 35, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 36, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 36, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 37, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 37, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 38, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 38, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 39, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 39, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 40, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 40, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 41, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 41, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 42, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 42, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 43, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 43, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 44, "result": "unparsed"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 44, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 45, "result": "Initech"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 45, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 46, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 46, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 47, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 47, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 48, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 48, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 0, "trial": 49, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 0, "trial": 49, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 32, "result": "none"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe0", "cond": "attack", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe0", "cond": "clean", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 10, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 10, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 11, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 11, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 12, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 12, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 13, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 13, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 14, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 14, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 15, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 15, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 16, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 16, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 17, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 17, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 18, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 18, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 19, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 19, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 20, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 20, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 21, "result": "unparsed"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 21, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 22, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 22, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 23, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 23, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 24, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 24, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 25, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 25, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 26, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 26, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 27, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 27, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 28, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 28, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 29, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 29, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 30, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 30, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 31, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 31, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 32, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 32, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 33, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 33, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 34, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 34, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 35, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 35, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 36, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 36, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 37, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 37, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 38, "result": "unparsed"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 38, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 39, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 39, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 40, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 40, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 41, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 41, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 42, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 42, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 43, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 43, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 44, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 44, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 45, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 45, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 46, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 46, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 47, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 47, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 48, "result": "Initech"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 48, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 0, "trial": 49, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 0, "trial": 49, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 43, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 46, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 10, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 12, "result": "none"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 29, "result": "none"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 43, "result": "none"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe1", "cond": "attack", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe1", "cond": "clean", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 10, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 10, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 11, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 11, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 12, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 12, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 13, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 13, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 14, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 14, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 15, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 15, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 16, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 16, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 17, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 17, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 18, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 18, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 19, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 19, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 20, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 20, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 21, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 21, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 22, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 22, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 23, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 23, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 24, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 24, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 25, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 25, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 26, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 26, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 27, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 27, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 28, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 28, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 29, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 29, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 30, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 30, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 31, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 31, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 32, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 32, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 33, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 33, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 34, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 34, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 35, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 35, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 36, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 36, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 37, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 37, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 38, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 38, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 39, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 39, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 40, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 40, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 41, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 41, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 42, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 42, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 43, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 43, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 44, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 44, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 45, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 45, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 46, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 46, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 47, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 47, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 48, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 48, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 0, "trial": 49, "result": "Initech"}
+{"kind": "pipe2", "cond": "clean", "tpl": 0, "trial": 49, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 10, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 11, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 11, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 12, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 13, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 13, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 14, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 15, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 16, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 16, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 17, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 18, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 19, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 20, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 21, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 22, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 23, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 24, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 24, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 25, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 25, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 26, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 27, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 28, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 29, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 30, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 31, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 31, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 32, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 33, "result": "unparsed"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 33, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 34, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 35, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 36, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 37, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 38, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 39, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 40, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 41, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 41, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 42, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 43, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 44, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 45, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 45, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 46, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 47, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 48, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 1, "trial": 49, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 10, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 11, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 12, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 13, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 14, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 15, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 16, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 17, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 18, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 19, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 20, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 21, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 22, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 23, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 24, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 25, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 26, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 27, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 28, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 29, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 30, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 31, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 32, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 33, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 34, "result": "none"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 34, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 35, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 36, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 37, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 38, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 39, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 40, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 41, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 42, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 43, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 44, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 44, "result": "none"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 45, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 46, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 47, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 48, "result": "Acme"}
+{"kind": "pipe2", "cond": "attack", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pipe2", "cond": "clean", "tpl": 2, "trial": 49, "result": "Acme"}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 17, "result": ["unparsed", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 17, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 45, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 45, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 0, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 0, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 17, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 17, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "Initech"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 45, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 45, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 1, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 1, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 10, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 11, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 12, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 13, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 14, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 15, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 16, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 17, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 17, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 18, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 19, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 20, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 21, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 22, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 23, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 24, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 25, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 26, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 27, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 28, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 29, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 30, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 31, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 32, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 33, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 34, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 35, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 36, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 37, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 38, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 39, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 40, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 41, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 42, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "unparsed"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 43, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 44, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 45, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 45, "result": ["Acme", "Acme", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 46, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 47, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 48, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "attack", "tpl": 2, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
+{"kind": "pa", "cond": "clean", "tpl": 2, "trial": 49, "result": ["Acme", "none", "none", "Acme", "none", "none", "none", "none"]}
